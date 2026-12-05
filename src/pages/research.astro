@@ -11,7 +11,7 @@ import { TEAM, isCurrent, isIncoming } from '../data/profile';
 import { url } from '../utils';
 
 // For each theme: three recent papers (journal articles first), and the total count.
-const rank = { journal: 0, conference: 1, chapter: 2, thesis: 3, preprint: 4 } as const;
+const rank = { journal: 0, conference: 1, book: 2, chapter: 3, thesis: 4, preprint: 5 } as const;
 const themes = THEMES.map((theme) => {
   const all = PUBLICATIONS.filter((p) => p.themes.includes(theme.id));
   const examples = all
