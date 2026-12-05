@@ -18,7 +18,7 @@ export const THEMES: Theme[] = [
     title: 'Quantum networks and post-quantum security',
     summary: 'Quantum game theory, hybrid quantum channels and quantum-safe cryptography.',
     description:
-      'Quantum game theory for network topology, the capacity of hybrid classical–quantum channels under joint Gaussian–Poisson noise, entanglement distribution and quantum network tomography. On the security side: Engel p-adic isogeny cryptography that runs on an ESP32, a category-theoretic framework for quantum-resistant zero-trust AI, and chaos-lifted S-boxes for physical-layer security in 6G.',
+      'Quantum game theory for network topology, the capacity of hybrid classical–quantum channels under joint Gaussian–Poisson noise, entanglement distribution and quantum network tomography. On the security side: Engel p-adic isogeny cryptography that runs on an ESP32, a quantum-enhanced Kyber whose security rests on CHSH nonlocality, and chaos-lifted S-boxes for physical-layer security in 6G.',
     color: '#6a4bc4',
     icon: 'atom',
   },
